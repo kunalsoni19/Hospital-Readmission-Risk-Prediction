@@ -12,6 +12,21 @@ End-to-end **Machine Learning** project predicting **30-day hospital readmission
 
 ---
 
+## 📈 Key Visualizations
+
+> Replace `<filename.png>` below with the exact filenames inside `visualizations/` (check with `dir visualizations` in Anaconda Prompt).
+
+### 1. Readmission Rate by Age Group
+![Early Readmission Rate by Age Group](visualizations/41.png)
+
+### 2. Model Performance (Confusion Matrix)
+![Model Performance](visualizations/40.png)
+
+### 3. Top Feature Importances
+![Feature Importance](visualizations/39.png)
+
+---
+
 ## 📂 Project Structure
 
 ```text
