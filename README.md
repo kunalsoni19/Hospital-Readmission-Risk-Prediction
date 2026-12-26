@@ -27,3 +27,29 @@ End-to-end **Machine Learning** project predicting **30-day hospital readmission
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
+
+---
+
+## 🏆 Model Performance
+
+* **Best Model:** Tuned Random Forest Classifier
+* **Test ROC-AUC:** `0.648`
+* **Recall:** `51%` (prioritized to capture more at-risk readmission cases)
+
+---
+
+## 🚀 Run Locally
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/Hospital_Readmission_Prediction_Kunal_Soni.ipynb
+```
+
+---
+
+## 📬 Connect With Me
+
+* **LinkedIn:** [linkedin.com/in/kunallsoni](https://www.linkedin.com/in/kunallsoni)
+* **GitHub:** [github.com/kunalsoni19](https://github.com/kunalsoni19)
+* **Email:** kunalsonicareer@gmail.com
